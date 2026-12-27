@@ -1,0 +1,72 @@
+# Swift / SPM
+.build/
+.swiftpm/
+Package.pins
+*.swiftmodule
+*.swiftdoc
+
+# Xcode & macOS
+.DS_Store
+**/.DS_Store
+._*
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+
+# Build & Release Distribution Artifacts
+build/
+dist/
+*.dmg
+*.dmg.sha256
+*.pkg
+*.app/
+SHA256SUMS.txt
+
+# SQLite & Runtime Databases / Logs
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+
+# Python / Virtual Environments
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Model Weights & Large ML Artifacts
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+*.npz
+*.mlmodel
+*.mlpackage
+
+# Secrets & Local Config
+.env
+.env.*
+*.pem
+*.p12
+*.cer
+*.key
+*.mobileprovision
+secrets.json
+
+# IDE & Internal Agent Docs
+.idea/
+.vscode/
+agent_docs/

@@ -1,0 +1,666 @@
+/* Navigation & Sidebar */
+"sidebar.explorer" = "Explorer";
+"sidebar.chat" = "Chat";
+"sidebar.telemetry" = "Telemetry";
+"sidebar.settings" = "Settings";
+"sidebar.downloads" = "Downloads";
+"sidebar.models" = "Downloaded Models";
+"sidebar.logs" = "Logs";
+
+/* Menu Bar */
+"menu.status.idle" = "Idle";
+"menu.status.generating" = "Generating";
+"menu.status.error" = "Error";
+"menu.open" = "Open MLX-Station";
+"menu.settings" = "Settings";
+"menu.quit" = "Quit MLX-Station";
+
+/* Common */
+"common.ok" = "OK";
+
+/* Explorer */
+"explorer.title" = "Hugging Face MLX Explorer";
+"explorer.search.placeholder" = "Search models (e.g. Qwen, Llama, Gemma, Coder)...";
+"explorer.search.button" = "Search";
+"explorer.sort.label" = "Sort";
+"explorer.sort.downloads" = "Downloads";
+"explorer.sort.trending" = "Trending";
+"explorer.sort.likes" = "Most Liked";
+"explorer.sort.newest" = "Newest";
+"explorer.sort.size_asc" = "Size (Smallest)";
+"explorer.sort.size_desc" = "Size (Largest)";
+"explorer.sort.best_fit" = "Best RAM Fit";
+"explorer.limit.label" = "Results per page";
+"explorer.limit.help" = "Number of models fetched per page from Hugging Face";
+"explorer.view.cards" = "Cards view";
+"explorer.view.grid" = "Grid view";
+"explorer.view.compact" = "Compact list view";
+"explorer.filter.toggle" = "Toggle advanced filters";
+"explorer.filter.all" = "All";
+"explorer.filter.lowbit" = "2-3 bit";
+"explorer.filter.4bit" = "4-bit / MXFP4";
+"explorer.filter.6bit" = "5-6 bit";
+"explorer.filter.8bit" = "8-bit / FP8";
+"explorer.filter.16bit" = "16-bit / FP16";
+"explorer.filter.quantization" = "Quantization";
+"explorer.filter.family" = "Model Family";
+"explorer.filter.params" = "Parameter Size";
+"explorer.filter.ramfit" = "RAM Fit";
+"explorer.filter.author" = "Author";
+"explorer.filter.hide_installed" = "Hide installed";
+"explorer.filter.hide_gated" = "Hide gated";
+"explorer.filter.reset" = "Reset Filters";
+"explorer.author.all" = "All Authors";
+"explorer.author.custom_placeholder" = "Custom author...";
+"explorer.category.all" = "All";
+"explorer.category.chat" = "Chat";
+"explorer.category.coding" = "Coding";
+"explorer.category.vision" = "Vision / VLM";
+"explorer.category.reasoning" = "Reasoning";
+"explorer.category.embeddings" = "Embeddings";
+"explorer.category.audio" = "Audio / Speech";
+"explorer.category.math" = "Math";
+"explorer.category.smallFast" = "Small & Fast";
+"explorer.category.uncensored" = "Uncensored";
+"explorer.family.all" = "All Families";
+"explorer.family.qwen" = "Qwen";
+"explorer.family.llama" = "Llama";
+"explorer.family.gemma" = "Gemma";
+"explorer.family.deepseek" = "DeepSeek";
+"explorer.family.mistral" = "Mistral";
+"explorer.family.phi" = "Phi";
+"explorer.family.smollm" = "SmolLM";
+"explorer.family.whisper" = "Whisper / Audio";
+"explorer.family.other" = "Other";
+"explorer.params.all" = "Any Size";
+"explorer.params.tiny" = "≤ 3B";
+"explorer.params.small" = "4B – 9B";
+"explorer.params.medium" = "10B – 32B";
+"explorer.params.large" = "33B – 70B";
+"explorer.params.xlarge" = "70B+";
+"explorer.ramfit.all" = "All Hardware";
+"explorer.ramfit.fitsRAM" = "Fits in RAM";
+"explorer.ramfit.perfectOnly" = "Perfect Fit Only";
+"explorer.status.showing" = "Showing %d of %d loaded models";
+"explorer.status.refresh" = "Refresh";
+"explorer.status.loading" = "Searching Hugging Face MLX models...";
+"explorer.error.title" = "Failed to load models";
+"explorer.error.retry" = "Retry";
+"explorer.empty.title" = "No models match your filters";
+"explorer.empty.subtitle" = "Try clearing some filters or broadening your search query.";
+"explorer.pagination.load_more" = "Load More Models";
+"explorer.pagination.loading" = "Loading more models...";
+"explorer.alert.title" = "Notice";
+"explorer.card.download" = "Download";
+"explorer.card.downloading" = "Downloading...";
+"explorer.card.installed" = "Installed";
+"explorer.card.details" = "Details";
+"explorer.card.gated" = "Gated";
+"explorer.card.size_unknown" = "Unknown size";
+"explorer.card.storage.select" = "Select Destination Volume";
+"explorer.card.error.nospace" = "Insufficient free disk space for this model";
+"explorer.card.error.nospace_format" = "Target volume '%@' does not have enough free disk space. Required: %lld MB, Available: %lld MB";
+"explorer.details.size" = "Disk Size";
+"explorer.details.engine" = "Recommended Engine";
+"explorer.details.params" = "Parameters";
+"explorer.details.family" = "Model Family";
+"explorer.details.files" = "Repository Files";
+"explorer.details.no_files" = "File list is unavailable for this model.";
+"explorer.details.tags" = "Tags";
+"explorer.details.open_hf" = "Open on Hugging Face";
+"explorer.details.gated_title" = "Gated Model Access Required";
+"explorer.details.gated_token_ok" = "Your Hugging Face token is configured and will be used when downloading.";
+"explorer.details.gated_token_missing" = "Configure your Hugging Face token in Settings after accepting the model license.";
+
+/* Chat */
+"chat.title" = "Interactive Chat";
+"chat.placeholder" = "Type a message (Shift+Enter for newline)...";
+"chat.send" = "Send";
+"chat.stop" = "Stop";
+"chat.clear" = "Clear";
+"chat.nomodel" = "No model currently loaded. Select a model to begin chatting.";
+"chat.metrics.tps" = "TPS";
+"chat.metrics.ttft" = "TTFT";
+"chat.metrics.tokens" = "Tokens";
+
+/* Telemetry */
+"telemetry.title" = "System Telemetry & Performance";
+"telemetry.memory.title" = "Unified Memory Allocation";
+"telemetry.memory.model" = "Model VRAM";
+"telemetry.memory.system" = "System Used";
+"telemetry.memory.free" = "Free RAM";
+"telemetry.pressure.normal" = "Normal";
+"telemetry.pressure.warning" = "Warning";
+"telemetry.pressure.critical" = "Critical";
+"telemetry.tps.title" = "Token Generation Speed (TPS)";
+"telemetry.models.title" = "Model Usage & Throughput";
+"telemetry.empty" = "No request telemetry logged yet.";
+"telemetry.fluidtop.title" = "Apple Silicon Hardware Monitor (FluidTop)";
+"telemetry.fluidtop.sampling" = "Sampling Apple Silicon hardware counters...";
+"telemetry.fluidtop.show_cores" = "Show Cores";
+"telemetry.fluidtop.metal_allocated" = "Metal Memory";
+"telemetry.fluidtop.ane_activity" = "Neural Engine Activity";
+"telemetry.fluidtop.power" = "SoC Power";
+"telemetry.fluidtop.avg_power" = "Rolling Avg (%ds)";
+"telemetry.fluidtop.cores_title" = "Per-Core CPU Utilization";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.general.title" = "General";
+"settings.general.menu_apps" = "Show apps in menu";
+"settings.general.auto_updates" = "Auto-download updates";
+"settings.general.expose_network" = "Expose Ollama to the network (0.0.0.0)";
+"settings.storage.title" = "Storage Pools";
+"settings.storage.browse" = "Browse...";
+"settings.storage.add" = "Add Volume";
+"settings.storage.default" = "Default";
+"settings.storage.disconnected" = "Disconnected volume";
+"settings.context.title" = "Context Length";
+"settings.context.warning" = "Large context windows (>64k) may require substantial Unified Memory.";
+"settings.keepalive.title" = "Idle Model Keep-Alive";
+"settings.keepalive.1m" = "1 min";
+"settings.keepalive.5m" = "5 min";
+"settings.keepalive.15m" = "15 min";
+"settings.keepalive.never" = "Never (Always in RAM)";
+
+/* Downloads */
+"downloads.title" = "Downloads";
+"downloads.subtitle" = "Monitor active downloads and review download history.";
+"downloads.active" = "Active Downloads";
+"downloads.active.empty" = "No active downloads in progress";
+"downloads.history" = "Download History & Statistics";
+"downloads.history.empty" = "No download history available";
+"downloads.clear" = "Clear History";
+"downloads.cancel" = "Cancel";
+"downloads.count" = "Downloaded";
+"downloads.eta" = "ETA";
+"downloads.status.inprogress" = "Downloading";
+"downloads.status.completed" = "Completed";
+"downloads.status.cancelled" = "Cancelled";
+
+/* Models Management */
+"models.title" = "Downloaded Models";
+"models.subtitle" = "Manage installed models, move weights between storage pools, or scan local Ollama.";
+"models.search.placeholder" = "Filter installed models...";
+"models.filter.volume" = "Storage Volume";
+"models.filter.all_volumes" = "All Volumes";
+"models.empty" = "No models installed yet";
+"models.empty.desc" = "Download models from Hugging Face Explorer or import from Ollama.";
+"models.btn.load" = "Load to RAM";
+"models.btn.unload" = "Unload";
+"models.btn.move" = "Move...";
+"models.btn.copy" = "Copy...";
+"models.btn.delete" = "Delete";
+"models.status.loaded" = "Active in Unified Memory";
+"models.status.disconnected" = "Disconnected";
+"models.move.title" = "Move Model";
+"models.move.desc" = "Select the target storage pool for";
+"models.copy.title" = "Copy Model";
+"models.copy.desc" = "Duplicate model weights to";
+"models.target_volume" = "Destination Pool";
+"models.delete.confirm" = "Confirm Deletion";
+"models.delete.btn" = "Delete Model";
+"models.delete.warning" = "Are you sure you want to permanently delete weights for";
+
+/* Ollama Scanner */
+"models.ollama.scan_btn" = "Scan Local Ollama";
+"models.ollama.title" = "Ollama Local Model Scanner";
+"models.ollama.scanning" = "Scanning manifests...";
+"models.ollama.not_found" = "No Ollama installation or models found.";
+"models.ollama.found_desc" = "Detected models from local Ollama. You can download native MLX versions:";
+"models.ollama.import_btn" = "Download MLX";
+"models.ollama.already_imported" = "Already in MLX Station";
+
+/* Logs */
+"logs.title" = "System Logs";
+"logs.subtitle" = "Live diagnostics, daemon operations, model loading and server telemetry.";
+"logs.copy_btn" = "Copy Logs";
+"logs.clear_btn" = "Clear";
+"logs.search.placeholder" = "Search log messages...";
+"logs.filter.level" = "Level";
+"logs.filter.subsystem" = "Subsystem";
+"logs.level.all" = "All Levels";
+"logs.subsystem.all" = "All Subsystems";
+"logs.autoscroll" = "Auto-scroll";
+"logs.empty" = "No log messages recorded yet";
+"logs.copied" = "Logs copied to clipboard!";
+
+/* Settings additions */
+"settings.language.title" = "Interface Language";
+"settings.language.desc" = "Choose the display language for the application.";
+
+/* Chat additions */
+"chat.model.label" = "Model:";
+"chat.select_model" = "Select a model...";
+"chat.loading_model" = "Loading weights into Unified Memory...";
+
+/* General */
+"general.cancel" = "Cancel";
+"general.error" = "Error";
+
+/* Model Architecture Compatibility */
+"models.badge.native_swift" = "Native Swift";
+"models.badge.python_mlx" = "Python MLX";
+"models.engine.loaded" = "Engine: %@";
+"models.compatibility.python_required" = "Requires Python MLX runtime (e.g. Gemma 4 / VLM)";
+
+/* Python Environment */
+"settings.python.title" = "Python Environment (MLX-LM)";
+"settings.python.desc" = "Interpreter used for models requiring Python MLX runtime (e.g. Gemma 4 / Vision-Language Models).";
+"settings.python.mlx_ready" = "Python %@ (mlx_lm: %@)";
+"settings.python.missing_mlx_hint" = "Module 'mlx_lm' is missing. Install with: pip3 install mlx-lm";
+"settings.python.detecting" = "Detecting Python runtime...";
+"settings.python.custom_placeholder" = "Default (Auto-detect) or enter custom python3 path...";
+"settings.python.browse" = "Browse...";
+"settings.python.reset" = "Reset";
+"common.choose" = "Choose";
+
+/* Chat parameters and thought parsing */
+"chat.params.btn" = "Parameters";
+"chat.params.title" = "Generation Parameters";
+"chat.params.temperature" = "Temperature";
+"chat.params.top_p" = "Top P";
+"chat.params.max_tokens" = "Max Tokens";
+"chat.thought.title" = "Thought Process";
+"chat.thought.thinking" = "Thinking...";
+"chat.thought.generating" = "Generating thoughts...";
+"chat.role.you" = "You";
+"chat.role.assistant" = "Assistant";
+"chat.history.title" = "Chat History";
+"chat.history.new" = "New Chat";
+"chat.history.empty" = "No conversation history";
+"chat.history.delete" = "Delete Chat";
+"chat.history.rename" = "Rename Chat";
+"chat.history.untitled" = "New Conversation";
+"chat.history.toggle" = "History";
+"chat.markdown.copy" = "Copy";
+"chat.markdown.copied" = "Copied";
+"chat.params.save_defaults" = "Save as Defaults";
+"chat.params.defaults_saved" = "Saved!";
+"chat.params.context_length" = "Context Length";
+"chat.session.switch_model" = "Load Model for This Chat";
+
+/* Phase 17: Benchmarks, Model Config, llmfit & Ollama Custom Path */
+"sidebar.benchmarks" = "Benchmarks";
+"models.btn.configure" = "Configure";
+"models.ollama.custom_path_placeholder" = "Default (~/.ollama/models/manifests) or custom path...";
+"models.ollama.rescan" = "Rescan";
+
+"llmfit.tier.perfect" = "Perfect";
+"llmfit.tier.good" = "Good";
+"llmfit.tier.marginal" = "Marginal";
+"llmfit.tier.too_tight" = "Too Tight";
+"llmfit.popover.title" = "Hardware Fit (llmfit)";
+"llmfit.popover.attribution" = "Estimated using AlexsJones/llmfit memory-bandwidth roofline & catalog data.";
+"llmfit.metric.est_speed" = "Est. Speed";
+"llmfit.metric.est_ram" = "Est. RAM";
+"llmfit.metric.params" = "Parameters";
+"llmfit.metric.rec_quant" = "Recommended Quant";
+"llmfit.score.fit" = "Fit";
+"llmfit.score.speed" = "Speed";
+"llmfit.score.quality" = "Quality";
+"llmfit.score.context" = "Context";
+"llmfit.calibrated_note" = "Calibrated with your local benchmark history.";
+
+"settings.llmfit.title" = "Hardware & llmfit Estimation";
+"settings.llmfit.desc" = "Local hardware estimation modeled after AlexsJones/llmfit (bandwidth roofline & model fit tiers).";
+"settings.llmfit.refresh_btn" = "Refresh llmfit Database";
+"settings.llmfit.refreshed" = "Updated llmfit catalog (%d model entries).";
+"settings.llmfit.cores" = "%dP + %dE Cores";
+"settings.llmfit.catalog_count" = "%d catalog entries";
+
+"model_config.title" = "Model Configuration";
+"model_config.tab.sampling" = "Sampling & Penalties";
+"model_config.tab.engine" = "Engine & KV Cache";
+"model_config.tab.prompt" = "System Prompt & Presets";
+"model_config.section.sampling" = "Sampling Parameters";
+"model_config.section.penalties" = "Repetition & Penalty Controls";
+"model_config.section.seed_stops" = "Determinism & Stop Sequences";
+"model_config.section.engine" = "Runtime & Optimization";
+"model_config.section.kv_cache" = "KV Cache & Prefill";
+"model_config.section.speculative" = "Speculative Decoding (Draft Model)";
+"model_config.speculative_desc" = "Use a smaller compatible model to propose draft tokens verified in parallel by the main model (Python MLX).";
+"model_config.section.presets" = "Quick Presets";
+"model_config.section.system_prompt" = "Default System Prompt";
+"model_config.system_prompt_desc" = "Injected automatically when a request or chat does not already include a system message.";
+"model_config.top_k" = "Top K";
+"model_config.min_p" = "Min P";
+"model_config.xtc_prob" = "XTC Probability";
+"model_config.xtc_threshold" = "XTC Threshold";
+"model_config.repetition_penalty" = "Repetition Penalty";
+"model_config.presence_penalty" = "Presence Penalty";
+"model_config.frequency_penalty" = "Frequency Penalty";
+"model_config.penalty_window" = "Penalty Context Window";
+"model_config.seed" = "Deterministic Seed";
+"model_config.stop_sequences" = "Stop Sequences";
+"model_config.add_stop" = "Add";
+"model_config.preferred_engine" = "Preferred Engine";
+"model_config.context_override" = "Context Length Override";
+"model_config.prompt_caching" = "Prefix Prompt Caching (KV Reuse)";
+"model_config.wired_limit" = "MLX Wired Memory Limit";
+"model_config.warmup_on_load" = "Warm-up Kernels on Load";
+"model_config.thinking_mode" = "Reasoning / Thinking Mode";
+"model_config.kv_bits" = "KV Cache Quantization";
+"model_config.kv_group_size" = "KV Group Size";
+"model_config.quantized_kv_start" = "Quantized KV Start Step";
+"model_config.prefill_step_size" = "Prefill Chunk Size";
+"model_config.draft_model" = "Draft Model";
+"model_config.num_draft_tokens" = "Draft Tokens per Step";
+"model_config.preset.balanced" = "Balanced";
+"model_config.preset.max_speed" = "Max Speed";
+"model_config.preset.coding" = "Coding";
+"model_config.preset.creative" = "Creative";
+"model_config.preset.low_ram" = "Long Context / Low RAM";
+"model_config.btn.reset" = "Reset Defaults";
+"model_config.btn.import_config" = "Import Model Config";
+"model_config.btn.save" = "Save Profile";
+"model_config.status.reset" = "Profile reset to defaults.";
+"model_config.status.imported" = "Imported defaults from model config.";
+"model_config.status.no_config_found" = "No generation_config.json defaults found on disk.";
+
+"benchmark.title" = "Model Benchmarks & Comparison";
+"benchmark.config.title" = "Benchmark Configuration";
+"benchmark.btn.select_all" = "Select All";
+"benchmark.btn.deselect_all" = "Deselect All";
+"benchmark.btn.run" = "Run Benchmark";
+"benchmark.btn.cancel" = "Cancel";
+"benchmark.btn.export" = "Export";
+"benchmark.btn.clear" = "Clear History";
+"benchmark.export.csv" = "Export as CSV";
+"benchmark.export.json" = "Export as JSON";
+"benchmark.export.success" = "Benchmark results exported successfully.";
+"benchmark.no_models" = "No installed models available. Download a model first.";
+"benchmark.suite.label" = "Test Suite";
+"benchmark.suite.quick" = "Quick Speed (128 tok)";
+"benchmark.suite.prefill" = "Prefill Stress (~1.2k tok)";
+"benchmark.suite.cache" = "Multi-Turn Prompt Cache";
+"benchmark.suite.coding" = "Coding Generation";
+"benchmark.suite.sustained" = "Sustained (512 tok)";
+"benchmark.suite.custom" = "Custom Prompt";
+"benchmark.iterations.label" = "Iterations";
+"benchmark.profile_label" = "Run Label";
+"benchmark.custom_prompt.placeholder" = "Enter custom benchmark prompt...";
+"benchmark.toggle.warmup" = "Warm-up";
+"benchmark.toggle.use_profiles" = "Use Model Profiles";
+"benchmark.toggle.ab_overrides" = "A/B Overrides";
+"benchmark.charts.title" = "Visual Performance Comparison";
+"benchmark.charts.empty" = "Run a benchmark to visualize model throughput, TTFT, and memory usage.";
+"benchmark.metric.decode_tps" = "Decode TPS";
+"benchmark.metric.ttft" = "TTFT (ms)";
+"benchmark.metric.prefill_tps" = "Prefill TPS";
+"benchmark.metric.peak_ram" = "Peak RAM";
+"benchmark.series.measured" = "Measured (Local)";
+"benchmark.series.llmfit_est" = "Est. (llmfit)";
+"benchmark.table.title" = "Benchmark Results";
+"benchmark.table.filter" = "Filter by model or label...";
+"benchmark.table.empty" = "No benchmark runs recorded yet.";
+"benchmark.sort.date" = "Newest";
+"benchmark.sort.decode_tps" = "Fastest Decode";
+"benchmark.sort.ttft" = "Lowest TTFT";
+"benchmark.sort.prefill" = "Fastest Prefill";
+"benchmark.sort.ram" = "Lowest RAM";
+"benchmark.clear_confirm.title" = "Clear Benchmark History?";
+"benchmark.clear_confirm.message" = "This will permanently delete all stored benchmark runs and results.";
+
+
+"settings.security.title" = "Security & Privacy";
+"settings.security.require_auth_localhost" = "Require API Key on Localhost";
+"settings.security.network_auth_enforced" = "Authentication is mandatory while network exposure (0.0.0.0) is active.";
+"settings.security.admin_key" = "Admin API Key (Full Management)";
+"settings.security.inference_key" = "Inference API Key (Chat & Embeddings Only)";
+"settings.security.not_generated" = "Not generated yet";
+"settings.security.rotate_btn" = "Rotate";
+"settings.security.key_copied" = "API key copied to clipboard.";
+"settings.security.key_rotated" = "Generated new API key.";
+"settings.security.cors_placeholder" = "Allowed CORS origins (comma-separated URLs)";
+"settings.security.save_btn" = "Save";
+"settings.security.cors_saved" = "CORS origin policy updated and server restarted.";
+"settings.security.hf_token" = "Hugging Face Access Token (Gated Models)";
+"settings.security.configured" = "Configured";
+"settings.security.not_configured" = "Not configured";
+"settings.security.hf_saved" = "Hugging Face token stored securely.";
+"settings.security.clear_btn" = "Clear";
+"settings.security.hf_cleared" = "Hugging Face token cleared.";
+"settings.security.privacy_mode" = "Privacy Mode (Do Not Persist Chat History & Tool Audits)";
+"settings.security.retention" = "History Retention";
+"settings.security.retention.forever" = "Keep Forever";
+"settings.security.prune_now" = "Prune Now";
+"settings.security.pruned_count" = "Pruned %d expired records.";
+
+"settings.updates.check_btn" = "Check for Updates";
+"settings.updates.up_to_date" = "Up to date (v%@)";
+"settings.updates.available_format" = "Update available: v%@";
+"settings.updates.open_release" = "View Release";
+"settings.cli.install_btn" = "Install mlxctl to ~/.local/bin";
+"settings.cli.installed_ok" = "Installed mlxctl symlink at %@.";
+"settings.cli.installed_path_hint" = "Linked mlxctl at %@ (add ~/.local/bin to PATH).";
+
+"settings.python.venv.title" = "Managed Python MLX Environment";
+"settings.python.venv.not_installed" = "Not created yet (uses isolated app venv)";
+"settings.python.venv.include_vlm" = "Include VLM (mlx-vlm)";
+"settings.python.venv.install_btn" = "Install / Repair Venv";
+"settings.python.venv.upgrade_btn" = "Upgrade MLX Packages";
+
+"model_config.section.lora" = "LoRA / QLoRA Adapter";
+"model_config.lora.desc" = "Optional adapter directory loaded alongside the base weights (uses Python MLX runtime).";
+"model_config.lora.placeholder" = "Select adapter directory...";
+"model_config.lora.clear" = "Clear";
+
+"models.convert.open_btn" = "Convert / Quantize";
+"models.convert.title" = "Convert & Quantize Model to MLX";
+"models.convert.desc" = "Convert a Hugging Face model or local checkpoint into an MLX quantized variant on a selected storage pool.";
+"models.convert.source_label" = "Source HF Repo ID or Local Directory";
+"models.convert.target_id_label" = "Target Local Model ID";
+"models.convert.bits" = "Quantization Bits";
+"models.convert.group_size" = "Group Size";
+"models.convert.start_btn" = "Start Conversion";
+
+"chat.attach.image" = "Attach Image";
+"chat.attach.file" = "Attach Text / Code File";
+"chat.editing.banner" = "Editing earlier prompt (subsequent turns will be replaced upon send)";
+"chat.export.markdown" = "Export as Markdown (.md)";
+"chat.export.json" = "Export as JSON (.json)";
+"chat.action.edit_resend" = "Edit & Resend";
+"chat.action.regenerate" = "Regenerate";
+
+/* Phase 1: Traffic Inspector, Smart Routing & MCP Client */
+"sidebar.inspector" = "Traffic Inspector";
+"settings.tab.general" = "General";
+"settings.tab.integrations" = "Integrations";
+
+"inspector.title" = "Traffic Inspector & Tool Bridge Debugger";
+"inspector.subtitle" = "Live inference timing breakdown, dialect detection, and JSON repair diffs.";
+"inspector.action.refresh" = "Refresh";
+"inspector.action.clear" = "Clear";
+"inspector.filter.endpoint" = "Filter endpoint (e.g. /v1/chat)...";
+"inspector.filter.errors_only" = "Errors only";
+"inspector.filter.repairs_only" = "JSON repairs only";
+"inspector.count_format" = "%d traces";
+"inspector.empty.title" = "No inference traces yet";
+"inspector.empty.desc" = "Send a request to OpenAI, Anthropic, or Ollama endpoints to inspect timings, tool dialects, and repairs.";
+"inspector.badge.fallback" = "Fallback";
+"inspector.badge.repaired" = "Repaired";
+"inspector.badge.private" = "Private";
+"inspector.privacy_banner" = "Privacy Mode active: prompt contents, reasoning blocks, and JSON payloads were omitted from this trace.";
+"inspector.tab.summary" = "Summary";
+"inspector.tab.prompt" = "Compiled Prompt";
+"inspector.tab.reasoning" = "Reasoning";
+"inspector.tab.diff" = "JSON Repair Diff";
+"inspector.field.client" = "Client";
+"inspector.field.streaming" = "Streaming";
+"inspector.field.tokens" = "Tokens";
+"inspector.field.alias" = "Routing Alias";
+"inspector.field.dialect" = "Detected Dialect";
+"inspector.field.native_template" = "Native Tool Template";
+"inspector.field.prompt_bridge" = "Prompt Bridge Used";
+"inspector.field.tags" = "Detected Tags";
+"inspector.no_payload" = "No compiled prompt captured for this trace.";
+"inspector.no_reasoning" = "No reasoning block captured for this trace.";
+"inspector.no_repairs" = "No tool-call or JSON repairs recorded for this trace.";
+"inspector.diff.raw" = "Raw Output";
+"inspector.diff.repaired" = "Repaired JSON";
+
+"integrations.routing.title" = "Smart Routing & Virtual Aliases";
+"integrations.routing.desc" = "Map aliases such as coder, fast, or vision to local models with automatic fallback under memory pressure.";
+"integrations.routing.alias_placeholder" = "Alias (e.g. coder)";
+"integrations.routing.primary_model" = "Primary Model";
+"integrations.routing.fallback_model" = "Fallback Model";
+"integrations.routing.no_fallback" = "None";
+"integrations.routing.fallback_memory" = "Fallback on memory warning";
+"integrations.routing.temp_optional" = "Temp (optional)";
+"integrations.routing.max_tokens_optional" = "Max tokens (optional)";
+"integrations.routing.empty" = "No virtual aliases configured yet.";
+"integrations.snippets.title" = "1-Click Client Configurations";
+"integrations.snippets.desc" = "Copy ready-to-use snippets pointing your coding tools to this local MLXStation server.";
+"integrations.snippets.use_alias" = "Use alias in snippet";
+"integrations.snippets.copied" = "Copied";
+"integrations.mcp.title" = "MCP Servers";
+"integrations.mcp.summary_format" = "%d configured server(s) • %d discovered tool(s). Manage connections from the Chat toolbar.";
+
+"chat.mcp.btn" = "MCP";
+"chat.mcp.btn_count" = "MCP (%d)";
+"chat.mcp.title" = "Model Context Protocol (MCP) Servers";
+"chat.mcp.empty" = "No MCP servers configured yet.";
+"chat.mcp.connect" = "Connect";
+"chat.mcp.disconnect" = "Disconnect";
+"chat.mcp.add_server" = "Add MCP Server";
+"chat.mcp.server_name" = "Server name";
+"chat.mcp.command_placeholder" = "Executable path or binary (e.g. python3)";
+"chat.mcp.args_placeholder" = "Space-separated arguments";
+"chat.mcp.endpoint_placeholder" = "http(s):// MCP endpoint URL";
+"chat.mcp.status.disconnected" = "Disconnected";
+"chat.mcp.status.connecting" = "Connecting...";
+"chat.mcp.status.connected" = "Connected (%d tools)";
+"chat.mcp.approval_title" = "Allow tool '%@' (%@)?";
+"chat.mcp.allow_once" = "Allow Once";
+"chat.mcp.allow_session" = "Allow in Session";
+"chat.mcp.deny" = "Deny";
+
+/* Phase 2: Disk KV Cache & Constrained Decoding */
+"model_config.structured_decoding_mode" = "Structured JSON Mode";
+"model_config.structured.auto" = "Auto (Grammar + Repair)";
+"model_config.structured.strict" = "Strict Grammar";
+"model_config.structured.repair" = "Repair Only";
+
+
+
+/* Local RAG & Knowledge Base */
+"sidebar.knowledge" = "Knowledge Base";
+"common.cancel" = "Cancel";
+"kb.title" = "Collections";
+"kb.collection.create" = "New Collection";
+"kb.collection.create_confirm" = "Create";
+"kb.collection.delete" = "Delete";
+"kb.collection.name_placeholder" = "Collection name";
+"kb.collection.desc_placeholder" = "Optional description";
+"kb.collection.meta" = "%d docs · %d chunks";
+"kb.collections.empty" = "No knowledge collections yet. Create one to index PDF, Markdown, or source code files.";
+"kb.select_or_create" = "Select a collection or create a new one";
+"kb.documents.title" = "Indexed Documents";
+"kb.documents.add" = "Add Documents";
+"kb.documents.empty" = "No documents indexed in this collection yet.";
+"kb.document.meta" = "%@ · %d chunks";
+"kb.status.indexing" = "Indexing documents...";
+"kb.status.indexed_count" = "Indexed %d document(s).";
+"kb.search.title" = "Hybrid Search (FTS5 + Vector RRF)";
+"kb.search.placeholder" = "Test a semantic + keyword query...";
+"kb.search.btn" = "Search";
+"chat.rag.pin" = "Knowledge";
+"chat.rag.none" = "No Collection";
+"chat.citations.count" = "Sources (%d)";
+
+/* LoRA Fine-Tuning & Audio (STT/TTS) */
+"sidebar.training" = "LoRA Training";
+"settings.python.venv.include_audio" = "Include mlx-audio (STT/TTS)";
+"lora.title" = "LoRA Fine-Tuning";
+"lora.section.model_dataset" = "Base Model & Dataset";
+"lora.section.hyperparams" = "Hyperparameters";
+"lora.section.fuse" = "Merge Adapter (Fuse)";
+"lora.section.logs" = "Training Logs";
+"lora.field.base_model" = "Base Model";
+"lora.field.dataset_dir" = "Dataset directory (train.jsonl)";
+"lora.field.adapter_name" = "Adapter name";
+"lora.field.rank" = "LoRA Rank: %d";
+"lora.field.layers" = "Layers: %d";
+"lora.field.batch_size" = "Batch Size: %d";
+"lora.field.iterations" = "Iterations: %d";
+"lora.field.learning_rate" = "Learning Rate";
+"lora.field.qlora" = "Use QLoRA (4-bit base)";
+"lora.field.fused_model_id" = "Output model ID (e.g. local/my-fused)";
+"lora.btn.browse" = "Browse";
+"lora.btn.start" = "Start Training";
+"lora.btn.stop" = "Stop";
+"lora.btn.attach_profile" = "Attach to Profile";
+"lora.btn.fuse" = "Fuse Adapter";
+"lora.dataset.valid" = "Valid %@ dataset (%d train, %d valid rows)";
+"lora.dataset.invalid" = "Invalid dataset directory";
+"lora.job.status" = "Status: %@";
+"lora.chart.loss_title" = "Live Loss Curve";
+"lora.chart.empty" = "Waiting for training metrics...";
+"lora.jobs.empty" = "Configure a dataset and start a LoRA training job.";
+"lora.error.invalid_lr" = "Invalid learning rate value.";
+"lora.status.started" = "LoRA training started.";
+"lora.status.attached" = "Adapter attached to model profile '%@'.";
+"lora.status.fused" = "Fused model saved as '%@'.";
+"chat.audio.start_mic" = "Record voice prompt";
+"chat.audio.stop_mic" = "Stop recording & transcribe";
+"chat.audio.no_mic" = "No microphone input device detected.";
+"chat.audio.listen" = "Listen";
+
+/* Native macOS: Quick Launcher, Thermal/Power, Headless LaunchAgent */
+"menu.quick_launcher" = "Quick Launcher (⌘⇧Space)";
+"menu.thermal.warning" = "Thermal State: %@";
+"quick_launcher.placeholder" = "Ask your local model...";
+"quick_launcher.capture_screen" = "Capture Screen";
+"quick_launcher.no_model" = "No model loaded";
+"quick_launcher.screen_attached" = "Screenshot attached";
+"quick_launcher.empty_hint" = "Type a prompt or capture the screen to ask the active model.";
+"quick_launcher.move_to_chat" = "Move to Full Chat";
+"quick_launcher.send" = "Send";
+"quick_launcher.no_display" = "No active display found.";
+"quick_launcher.capture_failed" = "Could not encode screen capture.";
+"benchmark.col.power" = "Avg Power";
+"benchmark.col.efficiency" = "Efficiency";
+"settings.quick_launcher.toggle" = "Enable Global Quick Launcher (⌘⇧Space)";
+"settings.thermal.title" = "Thermal & Battery Policy";
+"settings.thermal.pause_throttling" = "Auto-pause background jobs on serious/critical thermal state";
+"settings.thermal.pause_battery" = "Auto-pause background jobs on low battery";
+"settings.thermal.battery_threshold" = "Low battery threshold: %d%%";
+"settings.headless.title" = "Headless Daemon (LaunchAgent)";
+"settings.headless.install" = "Install Service";
+"settings.headless.uninstall" = "Uninstall Service";
+"settings.headless.refresh" = "Status";
+"settings.headless.installed" = "LaunchAgent installed and loaded.";
+"settings.headless.uninstalled" = "LaunchAgent uninstalled.";
+"settings.headless.status_running" = "Service is installed and running.";
+"settings.headless.status_installed" = "Service plist is installed (not currently loaded).";
+"settings.headless.status_absent" = "Service is not installed.";
+
+/* Phase 6: Scaling, Multi-Model Residency, Continuous Batching, Distributed Cluster */
+"model_config.pin_in_memory" = "Pin in Memory (Prevent LRU Eviction)";
+"menu.loaded_models" = "Loaded Model Slots";
+"settings.scaling.title" = "Multi-Model & Continuous Batching";
+"settings.scaling.max_models" = "Max concurrent models: %d";
+"settings.scaling.max_requests" = "Max concurrent requests per model: %d";
+"settings.cluster.title" = "Distributed Cluster (mlx.distributed)";
+"settings.cluster.enable" = "Enable distributed inference";
+"settings.cluster.backend" = "Backend";
+"settings.cluster.transport" = "Transport";
+"settings.cluster.add_node" = "Add Node";
+"settings.cluster.verify_ssh" = "Verify SSH Reachability";
+
+/* Server Port Configuration */
+"settings.server.port.title" = "Server Port";
+"settings.server.port.desc" = "TCP port for the local API server (1024–65535, default 11434).";
+"settings.server.port.apply" = "Apply";
+"settings.server.port.reset" = "Default (11434)";
+"settings.server.port.applied" = "Server restarted on port %d.";
+"settings.server.port.error.empty" = "Enter a port number.";
+"settings.server.port.error.format" = "Port must contain digits only.";
+"settings.server.port.error.range" = "Port must be between %d and %d.";
+"settings.server.status.running" = "Listening on %@";
+"settings.server.status.restarting" = "Restarting server...";
+"settings.server.status.stopped" = "Server stopped";
+"settings.server.retry_btn" = "Retry";
+"settings.headless.port_changed_hint" = "Server settings changed. Click 'Install Service' to update the LaunchAgent port.";
+"menu.server.error" = "Server error (port %d)";
