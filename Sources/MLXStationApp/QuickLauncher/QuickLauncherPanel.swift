@@ -1,7 +1,7 @@
 import SwiftUI
 import AppKit
 import Carbon
-import ScreenCaptureKit
+@preconcurrency import ScreenCaptureKit
 import CoreGraphics
 import MLXCore
 import MLXInference
