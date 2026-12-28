@@ -1,0 +1,40 @@
+title: MLX Station
+description: Native macOS workstation & local LLM server for Apple Silicon.
+remote_theme: just-the-docs/just-the-docs
+
+url: "https://akowynia.github.io"
+baseurl: "/MlxStation"
+
+permalink: pretty
+
+search_enabled: true
+search:
+  heading_level: 3
+  previews: 2
+  preview_words_before: 4
+  preview_words_after: 4
+  tokenizer_separator: /[\s/]+/
+  rel_url: true
+  button: false
+
+heading_anchors: true
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+# Enable copy button on code blocks
+enable_copy_code_button: true
+
+# Aux links shown in the top right of the header
+aux_links:
+  "MLX Station on GitHub":
+    - "https://github.com/akowynia/MlxStation"
+
+# Makes aux links open in a new tab
+aux_links_new_tab: true
+
+# Footer "Edit on GitHub" links
+footer_content: 'Copyright © 2026 Artur Kowynia. Distributed under an <a href="https://github.com/akowynia/MlxStation/blob/main/LICENSE">MIT license</a>.'
+
+# Google Analytics tracking (disabled by default; privacy-first project)
+ga_tracking: ""
