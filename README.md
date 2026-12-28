@@ -12,6 +12,7 @@
   <img alt="Platform" src="https://img.shields.io/badge/platform-macOS%2014%2B%20(Apple%20Silicon)-black?style=flat-square&logo=apple" />
   <img alt="Swift" src="https://img.shields.io/badge/Swift-6.0%2B-F05138?style=flat-square&logo=swift&logoColor=white" />
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" />
+  <a href="https://akowynia.github.io/MlxStation/"><img alt="Documentation" src="https://img.shields.io/badge/docs-GitHub%20Pages-12100E?style=flat-square" /></a>
 </p>
 
 ---
@@ -19,6 +20,26 @@
 **MLX Station** is a native SwiftUI macOS application, headless daemon, and CLI (`mlxctl`) for discovering, downloading, running, benchmarking, and serving local LLMs, VLMs, embeddings, and audio models on Apple Silicon using **MLX**.
 
 It provides drop-in compatibility for **OpenAI** (`/v1/*`), **Anthropic** (`/v1/messages`), and **Ollama** (`/api/*`) clients, alongside real-time Apple Silicon hardware telemetry, universal tool-calling translation, MCP integration, local RAG knowledge bases, and security-first defaults.
+
+## Documentation
+
+Full technical documentation is hosted on GitHub Pages at **[akowynia.github.io/MlxStation](https://akowynia.github.io/MlxStation/)** — available in [English](https://akowynia.github.io/MlxStation/) and [Polish](https://akowynia.github.io/MlxStation/pl/).
+
+The [Under the hood](https://akowynia.github.io/MlxStation/under-the-hood/) section is a deep dive into how everything actually works:
+
+- [Architecture overview](https://akowynia.github.io/MlxStation/under-the-hood/architecture) — modules, processes, and the end-to-end request flow
+- [Inference engines](https://akowynia.github.io/MlxStation/under-the-hood/inference) — mlx-swift, the managed Python runtime, batching, model slots, and the disk-backed KV cache
+- [HTTP server & protocol translation](https://akowynia.github.io/MlxStation/under-the-hood/server) — middleware stack and the OpenAI/Anthropic/Ollama adapters
+- [Model hub & downloads](https://akowynia.github.io/MlxStation/under-the-hood/hub) — Hugging Face search, **LLMFit** memory estimation, and the download pipeline
+- [Apple Silicon telemetry](https://akowynia.github.io/MlxStation/under-the-hood/telemetry) — Mach, Metal, and rootless IOReport behind **FluidTop**
+- [Tool calling & MCP](https://akowynia.github.io/MlxStation/under-the-hood/tools-mcp) — dialect detection, JSON grammar decoding, and the approval loop
+- [Knowledge bases & RAG](https://akowynia.github.io/MlxStation/under-the-hood/rag) — chunking, embeddings, FTS5, and reciprocal rank fusion
+- [Security model](https://akowynia.github.io/MlxStation/under-the-hood/security) — Keychain, auth roles, DNS-rebinding protection, and secret redaction
+- [App, daemon & CLI](https://akowynia.github.io/MlxStation/under-the-hood/app) — SwiftUI app, headless mode, LaunchAgent, and `mlxctl`
+
+Polish version: [Pod maską](https://akowynia.github.io/MlxStation/pl/pod-maska/) — pełny przewodnik techniczny po polsku.
+
+The documentation sources live in [`docs/`](docs/) and are rebuilt automatically on every push to `main` (`.github/workflows/pages.yml`).
 
 ## Key Features
 
